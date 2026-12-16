@@ -6,7 +6,7 @@ Voľne dostupné materiály zo školenia **AI v bežnom pracovnom dni**, ktoré 
 
 ## Čo tu nájdete
 
-- Prezentáciu zo školenia vo formáte PDF. Pribudne po školení 17. 12. 2026.
+- [Prezentáciu zo školenia vo formáte PDF](ai-v-praci.pdf) (27 strán, stav k 17. 12. 2026).
 
 ## O čom je školenie
 
